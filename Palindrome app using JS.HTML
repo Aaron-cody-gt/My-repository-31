@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <body>
+
+        <h2>JavaScript Palindrome Checking Function</h2>
+        <p id="p1"></p>
+
+        <script>
+            function palindrome(myString) {
+                // in case if any special characters or spaces are given in input that has to be removed.
+                var input = myString.replace(/[^A-Z0-9]/ig, "").toLowerCase();
+
+                // to check palidrome or not the string needs to be reversed so we are reversing it by splitting and joining it
+                var reversedInput = input.split('').reverse().join('');
+
+                // checking for palindrome
+                if (input === reverseInput) {
+                    document.getElementById("p1").innerHTML = "The String is Palindrome"
+                } else {
+                    document.getElementById("p1").innerHTML = "The String is not Palindrome"
+                }
+            }
+
+            // invoking function
+            palindrome("madam")
+        </script>
+    </body>
+</html>
